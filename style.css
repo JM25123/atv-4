@@ -7,7 +7,7 @@
 }
 
 body {
-    background-color: cornsilk;
+    background-color: rgb(252, 247, 231);
 }
 
 h1 {
@@ -41,7 +41,7 @@ input {
 }
 
 ::placeholder {
-    color: black;
+    color: rgb(19, 19, 19);
 }
 
 fieldset {
@@ -53,5 +53,5 @@ fieldset {
 }
 
 #troco {
-    color: rgb(240, 11, 171);
+    color: rgb(240, 11, 11);
 }
