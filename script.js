@@ -15,7 +15,7 @@ function calcularTroco() {
 
     if (numProduto == 1) {
         const totalCompra = 5 * quantidadeProduto
-        paragrafoResultado.textContent = `TROCO = ${troco.toFixed(2)}`
+        paragrafoResultado.textContent = `Valor a pagar = ${troco.toFixed(2)}`
     } 
 }
 
