@@ -55,3 +55,10 @@ fieldset {
 #troco {
     color: rgb(240, 11, 11);
 }
+
+#resultado {
+    color: deeppink;
+    margin-inline: 28rem;
+    border-radius: 1rem;
+    margin-top: 1rem;
+}
