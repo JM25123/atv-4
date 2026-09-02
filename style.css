@@ -45,15 +45,13 @@ input {
 }
 
 fieldset {
+    padding: inline 10rem;;
     padding: 16px;
-    margin-inline: 11rem;
+    margin-inline: auto;
     border-radius: 1rem;
     border-color: brown;
     background-color: antiquewhite;
-}
-
-#troco {
-    color: rgb(240, 11, 11);
+    width: fit-content;
 }
 
 #resultado {
